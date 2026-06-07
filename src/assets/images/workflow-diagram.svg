@@ -1,0 +1,56 @@
+<svg width="960" height="420" viewBox="0 0 960 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Abstract workflow diagram">
+  <defs>
+    <linearGradient id="flowStroke" x1="146" y1="214" x2="816" y2="214" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB" stop-opacity="0.62"/>
+      <stop offset="0.58" stop-color="#7C3AED" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="flowCard" x1="108" y1="92" x2="858" y2="332" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#F1F5F9" stop-opacity="0.62"/>
+    </linearGradient>
+    <filter id="flowShadow" x="60" y="54" width="860" height="324" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#0F172A" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="420" fill="transparent"/>
+  <ellipse cx="768" cy="104" rx="136" ry="90" fill="#DBEAFE" opacity="0.22"/>
+  <ellipse cx="226" cy="338" rx="154" ry="78" fill="#EDE9FE" opacity="0.20"/>
+
+  <g filter="url(#flowShadow)">
+    <rect x="94" y="82" width="772" height="252" rx="30" fill="url(#flowCard)" stroke="#CBD5E1" stroke-opacity="0.58"/>
+  </g>
+
+  <path d="M168 214H792" stroke="#CBD5E1" stroke-width="2" stroke-linecap="round"/>
+  <path d="M168 214C268 152 348 280 458 214C562 152 642 280 792 214" stroke="url(#flowStroke)" stroke-width="8" stroke-linecap="round"/>
+
+  <g>
+    <rect x="132" y="154" width="128" height="102" rx="20" fill="#FFFFFF" fill-opacity="0.88" stroke="#DBEAFE"/>
+    <circle cx="196" cy="192" r="18" fill="#DBEAFE"/>
+    <rect x="162" y="226" width="68" height="10" rx="5" fill="#334155" opacity="0.34"/>
+  </g>
+  <g>
+    <rect x="306" y="154" width="128" height="102" rx="20" fill="#FFFFFF" fill-opacity="0.86" stroke="#E2E8F0"/>
+    <circle cx="370" cy="192" r="18" fill="#EDE9FE"/>
+    <rect x="336" y="226" width="68" height="10" rx="5" fill="#334155" opacity="0.34"/>
+  </g>
+  <g>
+    <rect x="480" y="154" width="128" height="102" rx="20" fill="#FFFFFF" fill-opacity="0.86" stroke="#E2E8F0"/>
+    <circle cx="544" cy="192" r="18" fill="#DBEAFE"/>
+    <rect x="510" y="226" width="68" height="10" rx="5" fill="#334155" opacity="0.34"/>
+  </g>
+  <g>
+    <rect x="654" y="154" width="128" height="102" rx="20" fill="#FFFFFF" fill-opacity="0.88" stroke="#DBEAFE"/>
+    <circle cx="718" cy="192" r="18" fill="#E0F2FE"/>
+    <rect x="684" y="226" width="68" height="10" rx="5" fill="#334155" opacity="0.34"/>
+  </g>
+
+  <circle cx="196" cy="214" r="7" fill="#2563EB"/>
+  <circle cx="370" cy="214" r="7" fill="#7C3AED" opacity="0.72"/>
+  <circle cx="544" cy="214" r="7" fill="#2563EB" opacity="0.72"/>
+  <circle cx="718" cy="214" r="7" fill="#0EA5E9" opacity="0.72"/>
+
+  <rect x="174" y="110" width="176" height="10" rx="5" fill="#94A3B8" opacity="0.18"/>
+  <rect x="610" y="296" width="186" height="10" rx="5" fill="#94A3B8" opacity="0.20"/>
+</svg>
